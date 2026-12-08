@@ -22,6 +22,7 @@ The Edge AI Workflow is designed to help developers kickstart AI application dev
 | AMD | AIMB-2210   | Ryzen 8000 Series | [How-To](ai_system/amd/aimb-2210/README.md)  | [Convert & Optimize](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#download-ai-files) | [App Guide](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#application) |
 | AMD | ARK-3535   | Ryzen 8000 Series | [How-To](ai_system/amd/ark-3535/README.md)  | [Convert & Optimize](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#download-ai-files) | [App Guide](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#application) |
 | AMD | DS-054   | Ryzen 8000 Series | [How-To](ai_system/amd/ds-054/README.md)  | [Convert & Optimize](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#download-ai-files) | [App Guide](ai_sdk/amd/ryzenai/1.4/object_detection_demo-using-amd_ryzenaisdk.md#application) |
+| AMD | MIO-5380   | Ryzen AI Embedded P100 | [How-To](ai_system/amd/mio-5380/README.md)  | [Convert & Optimize](ai_sdk/amd/ryzenai/1.9.0/windows/object_detection_on_p100_windows_with_ryzenai_yolox-s.md#development-flow) | [App Guide](ai_sdk/amd/ryzenai/1.9.0/windows/object_detection_on_p100_windows_with_ryzenai_yolox-s.md#deploy) |
 
 
 # AI Accelerator
