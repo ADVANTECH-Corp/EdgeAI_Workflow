@@ -1,4 +1,4 @@
-Developing an Object Detection Application on AMD Ryzen AI Embedded P100 (Windows) Using AMD Quark
+Developing an Object Detection Application on AMD Ryzen AI Embedded P100 (Windows) Using Ryzen AI Software
 ===
 
 This example demonstrates how to develop and deploy a Vision AI application on the AMD Ryzen AI Embedded P100 platform using Ryzen AI Software and AMD Quark.
